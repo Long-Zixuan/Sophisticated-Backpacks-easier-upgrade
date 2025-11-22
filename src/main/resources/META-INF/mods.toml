@@ -1,0 +1,22 @@
+modLoader = "javafml"
+loaderVersion = "*"
+license = "LGPLv3"
+issueTrackerURL = ""
+
+[[mods]]
+displayTest = "IGNORE_SERVER_VERSION"
+modId = "sbue"
+version = "${version}"
+isplayName="Sophisticated Backpacks Easier Upgrade"
+displayURL="https://www.curseforge.com/minecraft/mc-mods/sophisticated-backpacks-upgrade-easier"
+logoFile="logo.png"
+credits=""
+authors="LoongLy"
+description='''You can upgrade Diamond backpack to Netherite backpack on crafting table'''
+
+[[dependencies.sophisticatedbackpackseasyupgrade]]
+modId="sophisticatedbackpacks"
+type="required"
+versionRange="[1.3.89,)"
+ordering="NONE"
+side="BOTH"
