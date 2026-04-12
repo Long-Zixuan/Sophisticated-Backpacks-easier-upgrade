@@ -15,9 +15,8 @@
     }
   },
   "pattern": [
-    "N  ",
-    " B ",
-    "   "
+    "N ",
+    " B"
   ],
   "result": {
     "item": "sophisticatedbackpacks:netherite_backpack"
